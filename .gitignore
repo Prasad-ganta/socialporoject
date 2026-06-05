@@ -1,0 +1,20 @@
+# Ignore node modules and environment files
+node_modules/
+/frontend/node_modules/
+/backend/node_modules/
+
+# Backend uploads
+/backend/uploads/
+
+# Local env files
+*.env
+.env.local
+.env.*.local
+
+# Editor and system files
+.DS_Store
+Thumbs.db
+
+# Local temporary files
+signup.json
+package-lock.json
